@@ -363,7 +363,7 @@ class EnvioEfactController extends Controller
                 $aux->document_reference_number = $document_references[1];
                 $aux->document_reference_reason_name = $reference_reason->name;
                 $aux->document_reference_reason_type = $reference_reason->type;
-                $aux->document_reference_serie = 'F' . sprintf('%03d', $document_references[0]);
+                $aux->document_reference_serie = 'B' . sprintf('%03d', $document_references[0]);
             } else {
                 $aux->document_reference_number = '';
                 $aux->document_reference_reason_name = '';
